@@ -6,6 +6,7 @@
     <OldToolsVersion>2.0</OldToolsVersion>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <LangVersion>8.0</LangVersion>
+    <Platforms>AnyCPU;x64;x86</Platforms>
     <Version>1.0</Version>      
   </PropertyGroup>
   <ItemGroup>
